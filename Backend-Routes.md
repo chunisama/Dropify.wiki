@@ -30,7 +30,7 @@
 * PATCH /api/playlists/:id - update a playlist
 * DELETE /api/playlists/:id - delete a playlist
 
-## likes
+## Likes
 * POST /api/songs/:song_id/likes - like a song
 * DELETE /api/chirps/:song_id/likes - unlike a song
 
