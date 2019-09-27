@@ -41,7 +41,7 @@ delete a song to playlist
 
 ## Genres
 * GET /api/genres - return all genres
-* GET /api/artists/:artist_id/genres - return all genres associated with artists??
+* GET /api/genres/:genre_id/artists - return all artists that belong to genres
 
 
 
