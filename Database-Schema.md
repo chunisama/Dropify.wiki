@@ -49,7 +49,7 @@
 | id           | integer   | not null, primary key |
 | name         | string    | not null, indexed     |
 | bio          | text      | not null              |
-| genre_id     | string    | not null, foreign key |
+| genre_id     | integer   | not null, foreign key |
 | created_at   | datetime  | not null              |
 | updated_at   | datetime  | not null              |
 
